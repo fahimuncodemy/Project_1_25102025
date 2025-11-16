@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-16T08:27:54 IST" name="Suite" finished-at="2025-11-16T08:28:30 IST" duration-ms="35355">
+    <groups>
+      <group name="regression">
+        <method signature="TC_01_Register_Random.acc_Register()[pri:0, instance:TestCases.TC_01_Register_Random@18078bef]" name="acc_Register" class="TestCases.TC_01_Register_Random"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2025-11-16T08:27:54 IST" name="Test" finished-at="2025-11-16T08:28:30 IST" duration-ms="35355">
+      <class name="TestCases.TC_01_Register_Random">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.TC_01_Register_Random@18078bef]" started-at="2025-11-16T08:27:55 IST" name="setUp" finished-at="2025-11-16T08:28:15 IST" duration-ms="19979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="acc_Register()[pri:0, instance:TestCases.TC_01_Register_Random@18078bef]" started-at="2025-11-16T08:28:15 IST" name="acc_Register" finished-at="2025-11-16T08:28:29 IST" duration-ms="14340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acc_Register -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.TC_01_Register_Random@18078bef]" started-at="2025-11-16T08:28:29 IST" name="tearDown" finished-at="2025-11-16T08:28:30 IST" duration-ms="635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.TC_01_Register_Random -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
