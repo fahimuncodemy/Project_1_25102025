@@ -7,7 +7,8 @@
   <test thread-count="5" name="Test">
  <!-- <parameter name="browser" value="chrome"/>  --> 
     <classes>
-      <class name="TestCases.TC_01_Register_Random"/> 
+     <!-- <class name="TestCases.TC_01_Register_Random"/> -->
+		<class name="TestCases.TC_01_LoginTest"/> 
       <!-- <class name="TestCases.TC_01_Register_DDT"/> -->
     </classes>
   </test> <!-- Test -->
